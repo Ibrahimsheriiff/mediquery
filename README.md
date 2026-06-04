@@ -1,5 +1,5 @@
 # MediQuery
-(docs/mediqueryui.png)
+![UI](docs/mediqueryui.png)
 MediQuery is a RAG system for clinical question answering where you ask a medical question, it searches a database of PubMed abstracts and returns a grounded answer with citations. The twist is that I deliberately chose BioBERT over a generic embedding model, and the difference is real.
 
 ---
@@ -28,7 +28,7 @@ Answer generated using only those sources, with citations
 
 The whole pipeline runs in about 15-20 seconds. Most of that is the LLM call.
 
-(docs/mediqueryanswer.png)
+![REASONING](docs/mediqueryanswer.png)
 
 ---
 
@@ -122,7 +122,7 @@ frontend/src/
 
 ---
 
-(docs/api.png)
+![API](docs/api.png)
 
 ## What's next
 
